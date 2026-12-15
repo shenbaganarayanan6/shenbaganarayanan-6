@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shenba | Shenbaganarayanan S: business analysis and internal controls</title>
+<meta name="description" content="Shenba (Shenbaganarayanan S) is a B.Com Corporate Secretaryship student at St. Xavier's College, Palayamkottai, who analyses businesses and checks their internal controls. Explore the island.">
+<meta name="theme-color" content="#1d0f12">
+<link rel="canonical" href="https://Shenbaga-narayanan-portfolio.vercel.app">
+<meta property="og:title" content="Shenba | Voxel Island portfolio">
+<meta property="og:description" content="Business analysis, internal controls and one very mineable island.">
+<meta property="og:url" content="https://Shenbaga-narayanan-portfolio.vercel.app">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1d0f12;--sf:#2e1a1f;--sf2:#3d2329;--tx:#ffeede;--mut:#d9c4b4;--ac:#ff5a1f;--ac2:#ffd166;--ln:#5a3a41;--dk:#150a0c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--bg);scrollbar-color:var(--ac) var(--sf)}
+::-webkit-scrollbar{width:14px}::-webkit-scrollbar-track{background:var(--sf)}::-webkit-scrollbar-thumb{background:var(--ac);border:3px solid var(--sf);border-radius:8px}
+body{margin:0;font:400 1.05rem/1.6 Nunito,system-ui,sans-serif;color:var(--tx);background:var(--bg);overflow-x:hidden}
+h1,h2,h3{font-family:'Lilita One',Impact,'Arial Black',sans-serif;font-weight:400;line-height:1.05;margin:0}
+p{margin:0 0 .8em}a{color:var(--ac2)}
+:focus-visible{outline:3px solid var(--ac2);outline-offset:3px}
+.wrap{max-width:1040px;margin:auto;padding:0 20px;position:relative;z-index:2}
+section{padding:72px 0;position:relative}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ac2);color:var(--bg);padding:12px 18px;border-radius:10px;z-index:100;font-weight:800}.skip:focus{left:8px}
+.sign{display:inline-block;position:relative;background:var(--ac2);color:var(--bg);padding:.4em 1.3em;border-radius:12px;font-size:clamp(1.6rem,5vw,2.4rem);box-shadow:0 6px 0 #8a5a14;margin:0 0 30px}
+.sign::before,.sign::after{content:"";position:absolute;top:50%;width:9px;height:9px;margin-top:-4px;border-radius:50%;background:#8a5a14}.sign::before{left:12px}.sign::after{right:12px}
+.panel{background:var(--sf);border:2px solid var(--ln);border-radius:18px;padding:22px;box-shadow:0 6px 0 var(--dk)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:14px;font:400 1.15rem 'Lilita One',Impact,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:translateY(5px)}
+.p{background:var(--ac);color:var(--bg);box-shadow:0 6px 0 #a8350b}.p:active{box-shadow:0 1px 0 #a8350b}
+.s{background:var(--sf);color:var(--ac2);box-shadow:0 6px 0 var(--dk);border:2px solid var(--ac2)}
+.rv{transition:opacity .6s,transform .6s}.js .rv{opacity:0;transform:translateY(26px)}.js .rv.in{opacity:1;transform:none}
+svg.vx{stroke:#1d0f12;stroke-opacity:.3;stroke-width:1;stroke-linejoin:round;overflow:visible}
+/* opening */
+#neon{position:fixed;inset:0;z-index:99;background:var(--bg);display:grid;place-items:center;align-content:center;gap:28px;animation:out .3s 2.2s forwards}
+.neon{font:400 clamp(3rem,15vw,7rem)/1 'Lilita One',Impact,sans-serif;color:var(--ac);text-shadow:0 0 6px var(--ac),0 0 26px var(--ac);animation:flick 1.5s forwards}
+#skip{min-height:44px;padding:0 22px;border-radius:12px;border:2px solid var(--ac2);background:none;color:var(--ac2);font:800 1rem Nunito,sans-serif;cursor:pointer}
+@keyframes flick{0%,6%{opacity:.04}7%,13%{opacity:1}14%,22%{opacity:.08}23%,100%{opacity:1}}
+@keyframes out{to{opacity:0;visibility:hidden}}
+/* header + hero */
+.top{position:absolute;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:12px 20px}
+.top nav{display:none}.top nav a{color:var(--tx);text-decoration:none;font-weight:800;padding:0 12px;min-height:44px;display:inline-flex;align-items:center}.top nav a:hover{color:var(--ac2)}
+.mono{display:block;width:48px;height:48px}
+.hero{position:relative;overflow:hidden;min-height:100svh;display:flex;align-items:center;padding:92px 0 48px}
+#far{position:absolute;inset:-20px;z-index:0;will-change:transform}#far svg{width:100%;height:100%}
+.cd{animation:drift 20s ease-in-out infinite alternate}.cd:nth-child(2n){animation-duration:27s}
+@keyframes drift{from{transform:translateX(-36px)}to{transform:translateX(36px)}}
+.em{position:absolute;bottom:-10px;width:6px;height:6px;background:var(--ac);opacity:0;animation:rise 8s linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-75vh);opacity:0}}
+#near{position:absolute;inset:0;z-index:3;pointer-events:none;will-change:transform}
+.nf{position:absolute;width:52px;animation:fl 5s ease-in-out infinite}.nf1{left:3%;bottom:5%}.nf2{right:5%;top:14%;width:38px;animation-delay:-2s}.nf3{right:14%;bottom:3%;width:32px;animation-delay:-3s}
+.hg{display:grid;gap:18px}
+.hi{font-weight:800;color:var(--mut);margin:0}
+h1{font-size:clamp(4rem,23vw,10rem);color:var(--tx);letter-spacing:.01em;text-shadow:0 .03em 0 #a8350b,0 .06em 0 #8a2d09,0 .09em 0 #6c2307,0 .12em 0 #4f1a05;margin:0 0 .12em}
+.lead{font-size:1.2rem;max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0 22px}
+#mid{will-change:transform}#mid svg{display:block;width:min(100%,520px);height:auto;margin:auto;animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+#isl .cb{cursor:pointer;transition:transform .5s cubic-bezier(.3,1.6,.5,1),opacity .5s;transform-box:fill-box;transform-origin:center}
+#isl .cb:hover{transform:translateY(-4px)}#isl .pop{transform:translateY(-70px) scale(.2);opacity:0;pointer-events:none}
+.dr{animation:dro 1.6s ease-in infinite}@keyframes dro{0%{transform:translateY(0);opacity:1}100%{transform:translateY(70px);opacity:0}}
+.mine{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin-top:10px;font-weight:700}
+.mine .btn{min-height:44px;font-size:1rem;padding:0 18px}
+/* now playing */
+.np{margin-top:6px;max-width:420px}
+.np-t{display:flex;gap:14px;align-items:center}.art{width:60px;flex:none;background:var(--bg);border-radius:12px;padding:8px}
+.np-t div{flex:1;min-width:0}.np-l{margin:0;font-weight:800;color:var(--ac2);font-size:.85rem}.np h3{font-size:1.2rem}.np-s{font-size:.92rem;color:var(--mut);margin:.2em 0 0}
+.eq{display:flex;gap:3px;height:30px;align-items:flex-end}.eq i{display:block;width:6px;height:100%;background:var(--ac2);transform-origin:bottom;animation:eq .9s ease-in-out infinite alternate}
+.eq i:nth-child(2){animation-delay:-.3s;animation-duration:.7s}.eq i:nth-child(3){animation-delay:-.6s;animation-duration:1.1s}.eq i:nth-child(4){animation-delay:-.2s;animation-duration:.8s}
+@keyframes eq{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
+.paused .eq i,.paused .pb i{animation-play-state:paused}
+.pb{height:10px;background:var(--dk);border-radius:6px;overflow:hidden;margin:14px 0}.pb i{display:block;height:100%;background:var(--ac);transform-origin:left;transform:scaleX(.4);animation:pg 14s linear forwards}
+@keyframes pg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{flex:1;min-height:44px;border:2px solid var(--ln);background:var(--bg);color:var(--tx);border-radius:10px;font:800 .9rem Nunito,sans-serif;cursor:pointer;transition:transform .15s}
+.tabs button:hover{transform:translateY(-2px)}.tabs button[aria-selected=true]{background:var(--ac2);color:var(--bg);border-color:var(--ac2)}
+/* about */
+.ab{display:grid;gap:24px;align-items:center}.house{width:min(100%,300px);margin:auto}.house svg{width:100%;height:auto;animation:fl 7s ease-in-out infinite}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{background:var(--bg);border:2px solid var(--ac);border-radius:10px;padding:8px 16px;font:400 1.1rem 'Lilita One',Impact,sans-serif;color:var(--ac2);box-shadow:0 4px 0 var(--dk)}
+/* skills */
+.grp{margin:0 0 26px}.grp h3{font-size:1.3rem;color:var(--ac2);margin:0 0 10px}
+.hb{display:flex;flex-wrap:wrap;gap:8px;background:var(--dk);border:3px solid var(--ln);border-radius:14px;padding:8px;width:fit-content;max-width:100%}
+.sl{width:92px;min-height:96px;background:var(--sf);border:3px solid var(--ln);border-radius:10px;color:var(--tx);cursor:pointer;display:grid;justify-items:center;align-content:center;gap:4px;padding:6px 4px;font:800 .82rem/1.15 Nunito,sans-serif;text-align:center;transition:transform .15s}
+.sl svg{width:40px;height:40px}.sl:hover{transform:translateY(-4px)}.sl.hot{border-color:var(--ac)}.sl[aria-pressed=true]{transform:translateY(-8px);border-color:var(--ac2);background:var(--sf2)}
+#sk{min-height:5.2em;margin-top:6px}.legend{color:var(--mut);font-size:.95rem}
+/* projects */
+.pj{display:grid;gap:22px}.card{display:grid;gap:14px;transition:transform .2s}.card:hover{transform:translateY(-6px)}
+.card svg{width:96px;height:auto}.card h3{font-size:1.6rem}.card dl{margin:0;display:grid;gap:8px}.card dt{font-weight:800;color:var(--ac2)}.card dd{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--ac);border-radius:10px;text-decoration:none;font-weight:800;color:var(--tx);transition:transform .15s}.links a:hover{transform:translateY(-3px);background:var(--sf2)}
+/* journey */
+.tl{list-style:none;margin:0;padding:0}.tl li{display:grid;grid-template-columns:84px 1fr;gap:18px;position:relative;padding-bottom:58px}
+.tl li::after{content:"";position:absolute;left:36px;top:118px;bottom:-6px;width:12px;background:repeating-linear-gradient(#9c5a33 0 6px,#5b2b1a 6px 8px);border-inline:3px solid #5b2b1a}.tl li:last-child{padding-bottom:0}.tl li:last-child::after{display:none}
+.tl svg{width:84px;height:auto;animation:fl 6s ease-in-out infinite}.tl li:nth-child(2n) svg{animation-delay:-2s}.tl h3{font-size:1.35rem}.when{margin:0 0 6px;font-weight:800;color:var(--ac2)}
+/* beyond */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}.tile{text-align:center;padding:18px 14px;transition:transform .2s}.tile:hover{transform:translateY(-6px) rotate(-1deg)}.tile svg{width:56px;height:56px}.tile h3{font-size:1.3rem;margin:6px 0}.tile p{margin:0;font-size:.95rem;color:var(--mut)}
+/* contact */
+.ct{display:grid;gap:24px;align-items:center}.mb{width:min(100%,280px);margin:auto}.mb svg{width:100%;height:auto}.flag{transition:transform .3s;transform-origin:158px 54px}.mb:hover .flag,.ct:focus-within .flag{transform:rotate(-80deg)}
+.ct ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:12px}
+.big{font:400 clamp(1.1rem,4.6vw,1.7rem) 'Lilita One',Impact,sans-serif;word-break:break-all;color:var(--ac2)}
+footer{padding:40px 0 56px;text-align:center;color:var(--mut);border-top:6px solid var(--sf);background:repeating-linear-gradient(90deg,var(--bg) 0 24px,#240f14 24px 48px)}footer p{margin:.3em 0}
+@media(min-width:760px){.top nav{display:flex}.pj{grid-template-columns:repeat(3,1fr)}.ab,.ct{grid-template-columns:280px 1fr}}
+@media(min-width:900px){.hg{grid-template-columns:1.05fr .95fr;align-items:center;gap:30px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#neon{display:none}.js .rv{opacity:1;transform:none}.em{display:none}}
+</style>
+</head>
+<body>
+<div id="neon" role="status" aria-label="Loading Shenba's island"><div class="neon">Shenba</div><button id="skip" type="button">Skip</button></div>
+<a class="skip" href="#about">Skip to content</a>
+<header class="top">
+<a href="#top" aria-label="Back to the top of the island"><svg class="mono vx" viewBox="-30 -4 60 60" role="img" aria-label="S monogram"><polygon points="0,0 26,13 0,26 -26,13" fill="#ffd166"/><polygon points="-26,13 0,26 0,54 -26,41" fill="#d9480f"/><polygon points="26,13 0,26 0,54 26,41" fill="#a8350b"/><text x="0" y="19" text-anchor="middle" font-family="Lilita One,Impact,sans-serif" font-size="17" fill="#1d0f12">S</text></svg></a>
+<nav aria-label="Main"><a href="#about">The house</a><a href="#skills">Inventory</a><a href="#projects">Buildings</a><a href="#journey">Islands</a><a href="#contact">Mailbox</a></nav>
+</header>
+<main id="top">
+<!-- 2. HERO -->
+<section class="hero" aria-label="Welcome">
+<div id="far" aria-hidden="true">
+<svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice"><defs><symbol id="cl" viewBox="0 0 120 40"><rect x="20" y="16" width="84" height="18" rx="5"/><rect x="38" y="4" width="38" height="16" rx="5"/><rect x="0" y="24" width="44" height="16" rx="5"/><rect x="80" y="26" width="40" height="14" rx="5"/></symbol></defs>
+<g fill="#4a2a30"><use class="cd" href="#cl" x="30" y="70" width="150" height="50"/><use class="cd" href="#cl" x="540" y="30" width="190" height="64"/><use class="cd" href="#cl" x="330" y="330" width="130" height="44"/><use class="cd" href="#cl" x="640" y="380" width="150" height="50"/></g></svg>
+<div id="fx"></div></div>
+<div id="near" aria-hidden="true"><svg class="nf nf1 vx" data-ic="gold"></svg><svg class="nf nf2 vx" data-ic="t1"></svg><svg class="nf nf3 vx" data-ic="ember"></svg></div>
+<div class="wrap hg">
+<div>
+<p class="hi">Hi, I'm Shenbaganarayanan S. Friends just call me</p>
+<h1>Shenba</h1>
+<p class="lead">I analyse and manage businesses, then make sure their internal controls hold. Think smoke detector for the balance sheet, minus the beeping.</p>
+<div class="cta"><a class="btn p" href="#projects">See my work</a><a class="btn s" href="#contact">Say hi</a></div>
+<!-- EDIT: sample -->
+<aside class="panel np rv" id="np" aria-label="Now playing">
+<div class="np-t"><svg class="art vx" id="art" aria-hidden="true"></svg><div><p class="np-l" id="npL"></p><h3 id="npT"></h3><p class="np-s" id="npS"></p></div><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+<div class="pb" aria-hidden="true"><i id="npB"></i></div>
+<div class="tabs" role="tablist" aria-label="Now playing tracks"><button role="tab" type="button">Building</button><button role="tab" type="button">Learning</button><button role="tab" type="button">Listening</button><button type="button" id="pp" aria-pressed="false">Pause</button></div>
+</aside>
+</div>
+<div id="mid">
+<svg id="isl" class="vx" viewBox="-175 -100 350 340" role="img" aria-label="A floating voxel island with trees, a lava-fall, a tiny house and a wooden sign reading Shenba"></svg>
+<div class="mine"><span>Blocks mined: <strong id="mc">0</strong></span><button class="btn s" id="mineBtn" type="button">Mine a block</button><button class="btn s" id="rebuild" type="button">Rebuild</button><span id="mm" aria-live="polite">Psst: every block is clickable.</span></div>
+</div>
+</div>
+</section>
+
+<!-- 3. ABOUT -->
+<section id="about" aria-labelledby="ah"><div class="wrap">
+<h2 class="sign rv" id="ah">Inside the house</h2>
+<div class="ab">
+<div class="house rv" aria-hidden="true"><svg id="hs" class="vx"></svg></div>
+<div class="panel rv">
+<p>Welcome in, mind the doormat. I'm Shenbaganarayanan S, a final-year B.Com Corporate Secretaryship student at St. Xavier's College (Autonomous), Palayamkottai, Tirunelveli.</p>
+<p>I like looking behind a business: where the money moves, who signs off, and which quiet little control stops a small slip from becoming a big one. Someone has to check the locks, and I enjoy it far more than is socially normal.</p>
+<p>Outside the ledger, I run on teamwork and a very long to-do list. My next quest: higher studies, and the right classroom to level up in.</p>
+<ul class="chips" aria-label="Three words friends use for me"><li>Curious</li><li>Energetic</li><li>Hardworking</li></ul>
+</div></div></div></section>
+
+<!-- 4. SKILLS -->
+<section id="skills" aria-labelledby="sh"><div class="wrap">
+<h2 class="sign rv" id="sh">Inventory</h2>
+<p class="legend rv">Orange-bordered slots are my main tools. Tap a block to inspect it.</p>
+<div class="grp rv"><h3>Numbers</h3><div class="hb">
+<!-- EDIT: sample (main-tool marking) -->
+<button class="sl hot" type="button" aria-pressed="false" data-d="Excel: my main pickaxe. Pivot tables, lookups and a healthy suspicion of any total that looks too round."><svg class="vx" data-ic="t1"></svg>Excel</button></div></div>
+<div class="grp rv"><h3>People</h3><div class="hb">
+<!-- EDIT: sample (main-tool marking) -->
+<button class="sl hot" type="button" aria-pressed="false" data-d="Leadership: I've run a department as its Secretary. Lesson learned: a good agenda is the cheapest control there is."><svg class="vx" data-ic="gold"></svg>Leadership</button>
+<button class="sl" type="button" aria-pressed="false" data-d="Teamwork: every big build on this island had more than one pair of hands. Mine are usually holding the checklist."><svg class="vx" data-ic="ember"></svg>Teamwork</button>
+<button class="sl" type="button" aria-pressed="false" data-d="Public speaking: I can explain internal controls to a full room without anyone checking their phone. Usually."><svg class="vx" data-ic="roof"></svg>Public speaking</button></div></div>
+<div class="grp rv"><h3>Craft</h3><div class="hb">
+<button class="sl" type="button" aria-pressed="false" data-d="Canva: where spreadsheets get dressed up for the party."><svg class="vx" data-ic="lava"></svg>Canva</button>
+<button class="sl" type="button" aria-pressed="false" data-d="Content writing: words with a clean audit trail. Every claim traces back to a source."><svg class="vx" data-ic="wall"></svg>Content writing</button></div></div>
+<p class="panel" id="sk" aria-live="polite">Nothing selected yet. Your move, Steve-adjacent explorer.</p>
+</div></section>
+
+<!-- 5. PROJECTS -->
+<section id="projects" aria-labelledby="ph"><div class="wrap">
+<h2 class="sign rv" id="ph">Buildings</h2>
+<div class="pj">
+<article class="panel card rv">
+<svg class="vx" data-b="0" aria-hidden="true"></svg>
+<h3>Investment habits of my own department</h3>
+<dl>
+<!-- EDIT: sample -->
+<div><dt>The problem</dt><dd>Plenty of students talk about investing, but nobody had measured how my batchmates actually save, choose and hesitate.</dd></div>
+<div><dt>What I built</dt><dd>A study of investment habits among B.Com Corporate Secretaryship students at St. Xavier's, Palayamkottai, from questionnaire to analysis.</dd></div>
+<!-- EDIT: sample -->
+<div><dt>Tools</dt><dd>Excel, survey questionnaire</dd></div>
+<!-- EDIT: sample -->
+<div><dt>Outcome</dt><dd>A clear picture of where students put their money and what holds them back.</dd></div></dl>
+<!-- EDIT: sample -->
+<div class="links"><a href="#">Read the case file</a></div></article>
+<!-- EDIT: sample -->
+<article class="panel card rv">
+<svg class="vx" data-b="1" aria-hidden="true"></svg>
+<h3>The Department Funds Ledger</h3>
+<dl><div><dt>The problem</dt><dd>Event budgets lived in chat messages, and chat messages do not balance.</dd></div>
+<div><dt>What I built</dt><dd>An Excel ledger with categories, an approval column, a running balance and a check that flags any entry without a matching receipt.</dd></div>
+<div><dt>Tools</dt><dd>Excel</dd></div>
+<div><dt>Outcome</dt><dd>Every rupee of an event budget can be traced back to a reason.</dd></div></dl>
+<div class="links"><a href="#">See the ledger</a></div></article>
+<!-- EDIT: sample -->
+<article class="panel card rv">
+<svg class="vx" data-b="2" aria-hidden="true"></svg>
+<h3>Board Meeting in a Box</h3>
+<dl><div><dt>The problem</dt><dd>First-time secretaries stare at a blank page the night before a meeting.</dd></div>
+<div><dt>What I built</dt><dd>A kit of notice, agenda and minutes templates, plus a one-page checklist, for mock department meetings.</dd></div>
+<div><dt>Tools</dt><dd>Canva, Excel, plain good writing</dd></div>
+<div><dt>Outcome</dt><dd>Mock meetings now start on time and end with minutes that make sense.</dd></div></dl>
+<div class="links"><a href="#">Open the kit</a></div></article>
+</div></div></section>
+
+<!-- 6. JOURNEY -->
+<section id="journey" aria-labelledby="jh"><div class="wrap">
+<h2 class="sign rv" id="jh">Islands and bridges</h2>
+<ol class="tl">
+<li class="rv"><svg class="vx" data-is="a" aria-hidden="true"></svg><div class="panel"><p class="when">Third year, graduating 2027</p><h3>B.Com Corporate Secretaryship</h3><p>St. Xavier's College (Autonomous), Palayamkottai. Company law by day, internal controls by obsession.</p></div></li>
+<!-- EDIT: sample -->
+<li class="rv"><svg class="vx" data-is="b" aria-hidden="true"></svg><div class="panel"><p class="when">Internship</p><h3>Digital marketing intern</h3><p>Learned how content, audience and numbers dance together, and how to write posts people actually finish reading.</p></div></li>
+<li class="rv"><svg class="vx" data-is="a" aria-hidden="true"></svg><div class="panel"><p class="when">Second year, then third year</p><h3>Joint Secretary, then Secretary of the department</h3><p>Promoted from holding the minutes to holding the meeting together.</p></div></li>
+<!-- EDIT: sample -->
+<li class="rv"><svg class="vx" data-is="b" aria-hidden="true"></svg><div class="panel"><p class="when">Achievement</p><h3>Lead organiser, department event</h3><p>Ran a student event with a budget, a checklist and zero missing chairs.</p></div></li>
+<!-- EDIT: sample -->
+<li class="rv"><svg class="vx" data-is="b" aria-hidden="true"></svg><div class="panel"><p class="when">Achievement</p><h3>Best presenter, department seminar</h3><p>Turned a dry topic into a room that asked for a second round of questions.</p></div></li>
+<li class="rv"><svg class="vx" data-is="gold" aria-hidden="true"></svg><div class="panel"><p class="when">Next island</p><h3>Higher studies</h3><p>Bridge under construction. Coordinates welcome.</p></div></li>
+</ol></div></section>
+
+<!-- 7. BEYOND CODE -->
+<section id="beyond" aria-labelledby="bh"><div class="wrap">
+<h2 class="sign rv" id="bh">The off-duty island</h2>
+<div class="tiles">
+<div class="panel tile rv"><svg class="vx" data-ic="t1" aria-hidden="true"></svg><h3>Cricket</h3><p>Strike rate matters, but so does rotating the strike.</p></div>
+<div class="panel tile rv"><svg class="vx" data-ic="gold" aria-hidden="true"></svg><h3>Anime</h3><p>Serious research into plot armour and dramatic staring contests.</p></div>
+<div class="panel tile rv"><svg class="vx" data-ic="roof" aria-hidden="true"></svg><h3>Fitness</h3><p>Progressive overload: the only audit where heavier is better.</p></div>
+<div class="panel tile rv"><svg class="vx" data-ic="lava" aria-hidden="true"></svg><h3>Dance</h3><p>Footwork with excellent internal controls. Mostly.</p></div>
+<div class="panel tile rv"><svg class="vx" data-ic="ember" aria-hidden="true"></svg><h3>Football</h3><p>Team sport, zero tolerance for offside entries.</p></div>
+<div class="panel tile rv"><svg class="vx" data-ic="wall" aria-hidden="true"></svg><h3>Music</h3><p>The background score to every spreadsheet.</p></div>
+<div class="panel tile rv"><svg class="vx" data-ic="t2" aria-hidden="true"></svg><h3>Gaming</h3><p>Resource management where the audit trail is a respawn.</p></div>
+</div></div></section>
+
+<!-- 8. CONTACT -->
+<section id="contact" aria-labelledby="ch"><div class="wrap">
+<h2 class="sign rv" id="ch">The mailbox on the dock</h2>
+<div class="ct">
+<div class="mb rv" aria-hidden="true"><svg viewBox="0 0 220 180"><rect x="0" y="140" width="220" height="16" fill="#9c5a33"/><path d="M40 140v-0M0 148h220" stroke="#5b2b1a" stroke-width="2"/><path d="M55 140v26M110 140v26M165 140v26" stroke="#5b2b1a" stroke-width="8"/><rect x="104" y="76" width="12" height="64" fill="#7a3b22"/><path d="M62 80V54a24 24 0 0 1 24-24h48a24 24 0 0 1 24 24v26z" fill="#ff5a1f" stroke="#97300b" stroke-width="4"/><rect x="80" y="52" width="60" height="8" rx="3" fill="#1d0f12"/><g class="flag"><rect x="156" y="16" width="5" height="40" fill="#ffd166"/><rect x="161" y="16" width="20" height="12" fill="#ffd166"/></g></svg></div>
+<div class="panel rv">
+<p>Mail is delivered promptly, and replies arrive faster than a quarterly report. Got a question, a project or a seat in a higher-studies programme? Drop it in.</p>
+<a class="big" href="mailto:shenbaganarayanan6@gmail.com">shenbaganarayanan6@gmail.com</a>
+<ul>
+<li><a class="btn p" href="mailto:shenbaganarayanan6@gmail.com">Send a letter</a></li>
+<!-- EDIT: sample (add your real LinkedIn link) -->
+<li><a class="btn s" href="#">LinkedIn</a></li>
+<!-- EDIT: sample (add your real GitHub link) -->
+<li><a class="btn s" href="#">GitHub</a></li></ul>
+</div></div></div></section>
+</main>
+
+<!-- 9. FOOTER -->
+<footer><div class="wrap"><p><strong>Shenbaganarayanan S</strong>, hand-placed block by block.</p><p>&copy; <span id="yr">2026</span> Shenba. Lost? Every path leads back to the <a href="#top">island</a>.</p></div></footer>
+
+<script>
+(()=>{
+const d=document,$=s=>d.querySelector(s),$$=s=>[...d.querySelectorAll(s)];
+d.documentElement.classList.add('js');
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* opening */
+const nn=$('#neon'),kill=()=>nn&&nn.remove();$('#skip').onclick=kill;setTimeout(kill,2400);if(rm)kill();
+/* voxels */
+const W=24,H=12,Z=24;
+const P={t1:['#ff7a3d','#d9480f','#a8350b'],t2:['#ff6a2c','#c9400f','#97300b'],dirt:['#5a3640','#43262d','#321c22'],dirt2:['#4f2e37','#3a2128','#2b181d'],wall:['#ffeede','#d9c7b5','#b8a595'],roof:['#ff5a1f','#c9400f','#97300b'],wood:['#9c5a33','#7a3b22','#5b2b1a'],gold:['#ffd166','#e0a93f','#b9892f'],lava:['#ffd166','#ff9a3d','#ff5a1f'],ember:['#ff9a3d','#e0661f','#b04a14']};
+const cube=(x,y,z,c)=>{const X=(x-y)*W,Y=(x+y)*H-z*Z,a=Y+H,b=Y+2*H;return{k:x+y+z,s:`<g class="cb"><polygon points="${X},${Y} ${X+W},${a} ${X},${b} ${X-W},${a}" fill="${c[0]}"/><polygon points="${X-W},${a} ${X},${b} ${X},${b+Z} ${X-W},${a+Z}" fill="${c[1]}"/><polygon points="${X+W},${a} ${X},${b} ${X},${b+Z} ${X+W},${a+Z}" fill="${c[2]}"/></g>`}};
+const draw=(el,l,x='')=>{el.innerHTML=l.sort((p,q)=>p.k-q.k).map(o=>o.s).join('')+x};
+$$('svg[data-ic]').forEach(s=>{s.setAttribute('viewBox','-26 -2 52 52');s.setAttribute('aria-hidden','true');draw(s,[cube(0,0,0,P[s.dataset.ic])])});
+const art=$('#art');art.setAttribute('viewBox','-26 -2 52 52');draw(art,[cube(0,0,0,P.lava)]);
+const B=[[[0,0,0,'t1'],[0,0,1,'t1'],[0,0,2,'t2'],[1,0,0,'gold'],[1,0,1,'gold'],[0,1,0,'ember'],[1,1,0,'t2']],
+[[0,0,0,'wall'],[1,0,0,'wall'],[0,1,0,'wall'],[1,1,0,'wall'],[0,0,1,'roof'],[1,0,1,'roof'],[0,1,1,'roof'],[1,1,1,'roof']],
+[[0,0,0,'dirt'],[1,0,0,'dirt'],[0,1,0,'dirt'],[1,1,0,'dirt'],[0,0,1,'wall'],[1,1,1,'wall'],[0,0,2,'gold'],[1,1,2,'gold']]];
+$$('svg[data-b]').forEach(s=>{s.setAttribute('viewBox','-52 -52 104 130');draw(s,B[s.dataset.b].map(([x,y,z,p])=>cube(x,y,z,P[p])))});
+$$('svg[data-is]').forEach((s,n)=>{s.setAttribute('viewBox','-50 -52 100 150');const t=s.dataset.is=='gold'?P.gold:s.dataset.is=='a'?P.t1:P.t2,l=[];
+for(let x=0;x<2;x++)for(let y=0;y<2;y++)l.push(cube(x,y,0,t),cube(x,y,-1,(x+y)%2?P.dirt:P.dirt2));
+l.push(cube(0,0,1,P.wood),cube(0,0,2,s.dataset.is=='gold'?P.wall:P.gold));draw(s,l)});
+/* hero island */
+const L=[];
+for(let x=0;x<7;x++)for(let y=0;y<7;y++){const lv=x==6&&y==3;
+L.push(cube(x,y,0,lv?P.lava:(x+y)%2?P.t1:P.t2));
+if(!(Math.abs(x-3)==3&&Math.abs(y-3)==3))L.push(cube(x,y,-1,lv?P.lava:(x+y)%2?P.dirt:P.dirt2));
+if(x>0&&x<6&&y>0&&y<6)L.push(cube(x,y,-2,P.dirt));
+if(x>1&&x<5&&y>1&&y<5)L.push(cube(x,y,-3,P.dirt2));
+if(x==3&&y==3)L.push(cube(x,y,-4,P.dirt))}
+[[1,3],[2,3],[1,4],[2,4]].forEach(([x,y])=>L.push(cube(x,y,1,P.wall),cube(x,y,2,P.roof)));L.push(cube(2,3,3,P.wood));
+[[5,1],[0,4],[0,0]].forEach(([x,y])=>L.push(cube(x,y,1,P.wood),cube(x,y,2,P.gold),cube(x,y,3,P.gold)));
+const isl=$('#isl');
+draw(isl,L,'<polygon points="-90,51 -78,57 -78,73 -90,67" fill="#1d0f12"/><g fill="#ffd166"><rect class="dr" x="88" y="166" width="6" height="10" rx="2"/><rect class="dr" x="94" y="166" width="6" height="10" rx="2" style="animation-delay:-.5s"/><rect class="dr" x="100" y="166" width="6" height="10" rx="2" style="animation-delay:-1s"/></g><g style="pointer-events:none"><rect x="21" y="112" width="6" height="34" fill="#7a3b22"/><rect x="-14" y="82" width="76" height="30" rx="5" fill="#8a4a2a" stroke="#5b2b1a" stroke-width="3"/><text x="24" y="104" text-anchor="middle" font-family="Lilita One,Impact,sans-serif" font-size="19" fill="#ffeede">Shenba</text></g>');
+const hs=$('#hs');hs.setAttribute('viewBox','-90 -90 180 190');
+draw(hs,[[0,0],[1,0],[0,1],[1,1]].flatMap(([x,y])=>[cube(x,y,0,P.dirt),cube(x,y,1,P.wall),cube(x,y,2,P.roof)]).concat([cube(1,0,3,P.wood)]));
+/* mining */
+let n=0;const msg=['+1 lava stone. Your inventory is judging you.','Careful, that block was load-bearing. Probably.','Mined. The auditor in me needs a receipt.','The island is now officially open plan.','Excellent swing. Zero depreciation.'];
+const mine=g=>{if(!g||g.classList.contains('pop'))return;g.classList.add('pop');n++;$('#mc').textContent=n;$('#mm').textContent=msg[n%msg.length]};
+isl.addEventListener('click',e=>mine(e.target.closest('.cb')));
+$('#mineBtn').onclick=()=>{const a=$$('#isl .cb:not(.pop)');mine(a[Math.floor(Math.random()*a.length)])};
+$('#rebuild').onclick=()=>{$$('#isl .pop').forEach(g=>g.classList.remove('pop'));n=0;$('#mc').textContent=0;$('#mm').textContent='Good as new. Better, in fact: freshly audited.'};
+/* embers + parallax */
+if(!rm){const fx=$('#fx');for(let i=0;i<14;i++){const e=d.createElement('i');e.className='em';e.style.cssText=`left:${Math.random()*100}%;animation-duration:${6+Math.random()*6}s;animation-delay:${-Math.random()*8}s`;fx.appendChild(e)}
+if(matchMedia('(pointer:fine)').matches){const Ls=[['#far',-8],['#mid',14],['#near',30]].map(([s,k])=>[$(s),k]);$('.hero').addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;Ls.forEach(([o,k])=>o.style.transform=`translate3d(${x*k}px,${y*k}px,0)`)})}}
+/* now playing */
+// EDIT: sample (replace with what you are really building, learning and hearing)
+const T=[['Currently building','A club-accounts checker in Excel','It flags the entries an auditor would raise an eyebrow at.'],['Currently learning','US CMA, one part at a time','Costs, forecasts and ethics, because numbers need manners too.'],['Currently listening to','Lo-fi beats to reconcile ledgers to','Swap in your real playlist. The ledgers will not mind.']];
+const tabs=$$('#np [role=tab]'),bar=$('#npB');let cur=0;
+const show=i=>{cur=i;[$('#npL'),$('#npT'),$('#npS')].forEach((el,k)=>el.textContent=T[i][k]);tabs.forEach((t,k)=>t.setAttribute('aria-selected',k==i));bar.style.animation='none';bar.offsetWidth;bar.style.animation=''};
+tabs.forEach((t,k)=>t.onclick=()=>show(k));bar.addEventListener('animationend',()=>show((cur+1)%3));
+$('#pp').onclick=e=>{const p=$('#np').classList.toggle('paused');e.target.setAttribute('aria-pressed',p);e.target.textContent=p?'Play':'Pause'};
+show(0);
+/* skills */
+const sk=$('#sk'),sl=$$('.sl');sl.forEach(b=>b.onclick=()=>{sl.forEach(o=>o.setAttribute('aria-pressed',o==b));sk.textContent=b.dataset.d});
+/* reveal + year */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});$$('.rv').forEach(o=>io.observe(o));
+$('#yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
